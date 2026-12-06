@@ -1,0 +1,40 @@
+AVMP – CASCOS AZULES DE ARGENTINA | VERSIÓN 5 – PROTOTIPO DEL PADRÓN NACIONAL
+
+CONTENIDO
+- index.html: sitio institucional público y formulario de consulta de afiliación.
+- admin.html: panel presidencial demostrativo de solicitudes.
+- padron.html: nueva vista demostrativa del Registro Nacional de Asociados AVMP (RNA-AVMP).
+- padron.css / padron.js: interfaz y lógica local del padrón de demostración.
+- assets/: emblema e íconos institucionales.
+- manifest.webmanifest / sw.js: base de instalación como PWA.
+
+NOVEDADES DE LA VERSIÓN 5
+- Se incorpora el Registro Nacional de Asociados AVMP (RNA-AVMP).
+- Se distingue entre solicitudes recibidas y asociados aprobados.
+- La numeración nacional correlativa usa el formato AVMP-0001.
+- El número se asigna únicamente al aprobar la admisión; no se asigna a solicitudes pendientes.
+- Los números asignados son definitivos y no deben reutilizarse.
+- Se incluyen búsqueda y filtro de asociados de ejemplo.
+- Se conserva la regla de que documentación y fotografías son opcionales.
+- Las categorías estatutarias quedan pendientes de cotejo con el Estatuto completo; no se inventan categorías.
+
+PARA PROBAR
+1. Descomprimir la carpeta completa.
+2. Abrir index.html para recorrer el sitio público.
+3. Abrir admin.html para revisar solicitudes ficticias.
+4. Desde el panel presidencial, ingresar al Registro Nacional para consultar el padrón ficticio.
+5. En el padrón, probar búsqueda y filtros. Los datos se guardan solo en el navegador de demostración.
+
+IMPORTANTE – SEGURIDAD Y ALCANCE
+Esta versión sigue siendo un PROTOTIPO LOCAL. No tiene autenticación, servidor, base de datos institucional, sincronización entre dispositivos, recepción real de solicitudes, almacenamiento privado de documentos, cobros ni credenciales verificables.
+Todos los registros son ficticios. No ingresar datos personales reales ni usar este panel para administrar el padrón verdadero.
+La numeración probada en esta maqueta no constituye una asignación institucional real.
+
+PRÓXIMAS ETAPAS TÉCNICAS
+1. Cotejar categorías y requisitos exactos con el Estatuto completo.
+2. Aprobar aviso de privacidad, consentimiento y plazos de conservación.
+3. Configurar alojamiento HTTPS, base de datos y autenticación segura.
+4. Implementar recepción segura de solicitudes y archivos opcionales.
+5. Crear roles y permisos: Presidencia, Secretaría, Tesorería y otros que apruebe la Asociación.
+6. Conectar RNA-AVMP, cuotas, pagos conciliados y credenciales QR verificables.
+7. Realizar pruebas de seguridad, auditoría y respaldo antes de abrir el servicio al público.

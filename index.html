@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12365a"><meta name="description" content="Aplicación institucional de la Asociación Civil Veteranos Misiones de Paz – Cascos Azules de Argentina.">
+  <title>AVMP – Cascos Azules de Argentina</title>
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="AVMP, inicio"><img src="assets/logo-avmp.webp" alt="Emblema de Veteranos de Misiones de Paz"><span><b>AVMP</b><small>CASCOS AZULES DE ARGENTINA</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav id="mainNav" aria-label="Navegación principal">
+    <a href="#asociacion">La Asociación</a><a href="#afiliacion">Afiliarme</a><a href="#novedades">Novedades</a><a href="#delegaciones">Delegaciones</a><a href="#contacto">Contacto</a>
+    <button class="nav-login" onclick="window.location.href='socio.html'">Área de socios</button>
+  </nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-shade"></div><div class="hero-content">
+    <p class="eyebrow">ASOCIACIÓN CIVIL · PERSONERÍA JURÍDICA A-5.577/2025</p>
+    <h1>Una comunidad unida por el servicio, la memoria y la paz.</h1>
+    <p>El espacio institucional de los veteranos argentinos de misiones de paz.</p>
+    <div class="hero-actions"><a class="btn gold" href="#afiliacion">Conocer cómo asociarme</a><a class="btn outline" href="#asociacion">Conocer la AVMP</a></div>
+  </div>
+</section>
+<section class="quick-links" aria-label="Accesos rápidos">
+  <a href="#asociacion"><span>✦</span>La AVMP</a><a href="#afiliacion"><span>＋</span>Afiliaciones</a><a href="#cuotas"><span>＄</span>Cuotas</a><button onclick="window.location.href='socio.html'"><span>▣</span>Credencial</button><a href="#novedades"><span>▤</span>Noticias</a><a href="#delegaciones"><span>⌖</span>Delegaciones</a>
+</section>
+<section class="section two-col" id="asociacion">
+  <div><p class="eyebrow blue">NUESTRA INSTITUCIÓN</p><h2>La paz como compromiso y legado</h2><p>La Asociación Civil Veteranos Misiones de Paz – Cascos Azules de Argentina reúne y representa a quienes han participado en misiones de paz, promoviendo la memoria, el compañerismo, la identidad y los valores del servicio.</p><p>Este espacio digital busca acercar la institución a sus asociados y a toda persona interesada en conocer su labor.</p><a class="text-link" href="#contacto">Ponete en contacto →</a></div>
+  <aside class="motto"><div class="laurel">✦</div><p>“La Paz, único estado para convivir”</p><small>LEMA INSTITUCIONAL</small></aside>
+</section>
+<section class="section pale" id="afiliacion"><div class="section-heading"><p class="eyebrow blue">SUMATE A LA COMUNIDAD</p><h2>Solicitud de afiliación</h2><p>Dejanos tus datos para iniciar una consulta de incorporación. La solicitud no implica afiliación automática: será evaluada por las autoridades conforme al Estatuto.</p></div>
+<form id="joinForm" class="form-card">
+  <div class="form-grid">
+    <label>Nombre y apellido<input name="nombre" required maxlength="100" autocomplete="name" placeholder="Tu nombre completo"></label>
+    <label>Correo electrónico<input name="email" type="email" required maxlength="150" autocomplete="email" placeholder="nombre@correo.com"></label>
+    <label>Teléfono de contacto<input name="telefono" maxlength="40" autocomplete="tel" placeholder="Código de área y número"></label>
+    <label>Provincia<input name="provincia" maxlength="80" placeholder="Provincia de residencia"></label>
+    <div class="full mission-intro"><b>Antecedentes de la misión de paz</b><p>Si recordás estos datos, completalos para ayudarnos a orientar la verificación. Si no recordás alguno, podés dejarlo en blanco. No necesitás tener documentación para iniciar tu solicitud.</p></div>
+    <label>Misión o contingente (opcional)<input name="mision" maxlength="150" placeholder="Ej.: UNFICYP, FTA11"></label>
+    <label>Número de misión / contingente (opcional)<input name="numero_mision" maxlength="80" placeholder="Si lo recordás"></label>
+    <label>Lugar o país donde prestaste servicio (opcional)<input name="lugar_mision" maxlength="120" placeholder="País, región o localidad"></label>
+    <label>Año o período (opcional)<input name="periodo_mision" maxlength="60" placeholder="Ej.: 1998 o 1998–1999"></label>
+    <label class="full">Otros datos que puedan ayudarnos (opcional)<textarea name="mensaje" rows="3" maxlength="1000" placeholder="Unidad, función, compañeros que recuerdes u otra referencia que quieras compartir."></textarea></label>
+    <label class="full">Documentación o fotografías de respaldo (opcional)<input name="archivos" id="supportFiles" type="file" accept=".pdf,.jpg,.jpeg,.png,.webp" multiple><small class="field-help">Podés adjuntar constancias, acreditaciones o fotografías si las conservás. No es obligatorio. En esta versión de prueba los archivos no se cargan ni se envían; esta función se habilitará con almacenamiento privado y seguro.</small></label>
+    <label class="check full"><input type="checkbox" required> Autorizo a la AVMP a utilizar los datos que proporciono para gestionar y evaluar mi consulta de afiliación. Comprendo que serán tratados confidencialmente y que, si fuera necesario consultar antecedentes con otros veteranos, se solicitará mi autorización antes de compartir mis datos personales.</label>
+  </div>
+  <button class="btn primary" type="submit">Preparar solicitud</button><p class="form-note">Prototipo: prepara un correo dirigido a la Asociación. No almacena ni transmite automáticamente datos o archivos. No ingreses documentación sensible en esta versión de prueba.</p><div id="joinFeedback" class="feedback" role="status" aria-live="polite"></div>
+</form></section>
+<section class="section" id="cuotas"><div class="section-heading"><p class="eyebrow blue">SERVICIOS PARA ASOCIADOS</p><h2>Cuotas sociales</h2><p>La futura área privada permitirá consultar cuotas, vencimientos e historial de pagos.</p></div><div class="info-grid"><article class="info-card"><span class="card-icon">＄</span><h3>Medios de pago</h3><p>Se prevé incorporar transferencia bancaria, Mercado Pago y registro de pagos en efectivo por Tesorería.</p></article><article class="info-card"><span class="card-icon">✓</span><h3>Comprobantes</h3><p>Los pagos deberán quedar verificados y asociados al registro de cada socio.</p></article><article class="info-card"><span class="card-icon">▣</span><h3>Credencial digital</h3><p>La credencial con código QR se habilitará cuando esté conectado el padrón oficial.</p></article></div><p class="notice">Los pagos y las credenciales todavía no están habilitados en esta versión de prueba.</p></section>
+<section class="section pale" id="novedades"><div class="section-heading"><p class="eyebrow blue">ACTUALIDAD INSTITUCIONAL</p><h2>Novedades y actividades</h2><p>Un espacio para comunicados, convocatorias, encuentros y memoria de nuestras misiones.</p></div><div class="info-grid"><article class="info-card"><span class="tag">INSTITUCIONAL</span><h3>Comunicaciones oficiales</h3><p>Próximamente se publicarán aquí las novedades y comunicados de la AVMP.</p></article><article class="info-card"><span class="tag">ACTIVIDADES</span><h3>Encuentros y convocatorias</h3><p>Información sobre reuniones, actos y actividades de la comunidad.</p></article><article class="info-card"><span class="tag">MEMORIA</span><h3>Historia de nuestros veteranos</h3><p>Un lugar para preservar testimonios, fotografías y experiencias.</p></article></div></section>
+<section class="section" id="delegaciones"><div class="section-heading"><p class="eyebrow blue">PRESENCIA FEDERAL</p><h2>Delegaciones</h2><p>La AVMP trabaja para fortalecer la comunicación con sus integrantes en todo el país.</p></div><div class="delegation-box"><div class="pin">⌖</div><div><h3>Red nacional en desarrollo</h3><p>Los datos de delegaciones y representantes se incorporarán una vez confirmados oficialmente por la Asociación.</p></div></div></section>
+<section class="member-section" id="socios"><div class="member-inner"><div><p class="eyebrow gold-text">ÁREA EXCLUSIVA</p><h2>Un espacio para nuestros socios</h2><p>En la siguiente etapa, cada asociado podrá ingresar de forma segura para consultar sus datos, cuotas y credencial digital.</p></div><div class="login-card"><div class="lock">▣</div><h3>Acceso de socios</h3><p>El inicio de sesión estará disponible cuando se implemente el registro seguro de asociados.</p><a class="btn gold" href="socio.html">Ingresar al Área de Socios (Demostración)</a><div id="loginFeedback" class="feedback light" role="status"></div></div></div></section>
+<section class="section contact" id="contacto"><div><p class="eyebrow blue">ESTAMOS EN CONTACTO</p><h2>Comunicate con la AVMP</h2><p>Para consultas institucionales y solicitudes de información, escribinos por correo electrónico.</p></div><a class="contact-mail" href="mailto:vmpargentina@yahoo.com">✉ vmpargentina@yahoo.com</a></section>
+</main>
+<footer><img src="assets/logo-avmp.webp" alt=""/><div><b>AVMP – Cascos Azules de Argentina</b><small>La Paz, único estado para convivir · Personería Jurídica A-5.577/2025</small></div><span>© <span id="year"></span> AVMP</span></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f50"><title>RNA-AVMP | Registro Nacional de Asociados</title>
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="padron.css">
+</head>
+<body>
+<header class="head"><a href="index.html" class="brand"><img src="assets/logo-avmp.webp" alt="Emblema AVMP"><span><b>AVMP</b><small>CASCOS AZULES DE ARGENTINA</small></span></a><a class="back" href="admin.html">← Panel presidencial</a></header>
+<main class="wrap">
+ <div class="intro"><p class="eyebrow">GESTIÓN INSTITUCIONAL · DEMOSTRACIÓN</p><h1>Registro Nacional de Asociados</h1><p>RNA-AVMP · Padrón nacional único de asociados aprobados.</p></div>
+ <div class="warning"><b>Prototipo con datos ficticios.</b> No es el padrón oficial. No ingresar, copiar ni administrar aquí datos personales reales. Esta maqueta no tiene acceso protegido ni conexión a una base de datos institucional.</div>
+ <section class="stats">
+  <article><span>Asociados de ejemplo</span><strong id="total">0</strong><small>Registros ficticios</small></article>
+  <article><span>Numeración asignada</span><strong id="numbered">0</strong><small>Altas aprobadas de ejemplo</small></article>
+  <article><span>Solicitudes pendientes</span><strong id="pending">0</strong><small>No integran el padrón</small></article>
+ </section>
+ <section class="workspace">
+  <div class="section-head"><div><p class="eyebrow">PADRÓN NACIONAL</p><h2>Asociados aprobados</h2><p class="muted">Cada asociado aprobado recibe un número nacional correlativo, único y definitivo.</p></div><span class="demo-pill">DATOS FICTICIOS</span></div>
+  <div class="toolbar"><label>Buscar<input id="q" type="search" placeholder="Número, nombre, misión o destino"></label><label>Filtrar por situación<select id="filter"><option value="all">Todas</option><option value="Activo">Activo</option><option value="Pendiente">Pendiente</option></select></label></div>
+  <div class="table-wrap"><table><thead><tr><th>N.º de asociado</th><th>Nombre de ejemplo</th><th>Misión / contingente</th><th>Destino</th><th>Período</th><th>Situación</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <p id="empty" class="empty" hidden>No hay registros que coincidan con la búsqueda.</p>
+ </section>
+ <section class="panel"><p class="eyebrow">REGLA DE NUMERACIÓN ACORDADA</p><h2>AVMP-0001</h2><p>El número se asigna únicamente después de la aprobación formal de la admisión por la autoridad competente. La secuencia es nacional, correlativa, definitiva y no reutilizable. Una solicitud recibida o en verificación no recibe número de asociado.</p></section>
+ <section class="panel"><p class="eyebrow">DATOS A VALIDAR</p><h2>Categorías y condiciones estatutarias</h2><p>La clasificación de asociados, sus derechos y requisitos deberán incorporarse exactamente como figuren en el Estatuto vigente. Esta versión no presupone ni crea categorías. También deberán definirse los permisos de consulta y modificación según las autoridades que designe la Asociación.</p></section>
+</main>
+<footer>AVMP – Cascos Azules de Argentina · RNA-AVMP · La Paz, único estado para convivir</footer>
+<script src="padron.js"></script>
+</body></html>

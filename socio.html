@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f50">
+<title>Área de Socios | Credencial Digital AVMP</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="socio.css">
+</head>
+<body>
+<header class="head">
+  <a href="index.html" class="brand">
+    <img src="assets/logo-avmp.webp" alt="Emblema AVMP">
+    <span><b>AVMP</b><small>CASCOS AZULES DE ARGENTINA</small></span>
+  </a>
+  <a class="back" href="index.html">← Volver al inicio</a>
+</header>
+
+<main class="wrap">
+  <div class="intro">
+    <p class="eyebrow">MIEMBRO CASCOS AZULES · VISTA DEMOSTRATIVA</p>
+    <h1>Área Digital de Asociados</h1>
+    <p>Acceso rápido a tu credencial, estado de cuotas y comunicaciones institucionales.</p>
+  </div>
+
+  <section class="demo-selector">
+    <label for="memberSelect"><b>Simular Asociado en este dispositivo:</b></label>
+    <select id="memberSelect"></select>
+  </section>
+
+  <!-- SECCIÓN 1: CREDENCIAL DIGITAL -->
+  <section class="card-section">
+    <div class="card-header">
+      <h2>Credencial Digital de Asociado</h2>
+      <span class="badge" id="credStatusBadge">ACTIVO</span>
+    </div>
+
+    <div class="digital-card" id="digitalCard">
+      <div class="card-top">
+        <img src="assets/logo-avmp.webp" alt="AVMP Logo" class="card-logo">
+        <div class="card-title-group">
+          <h3>ASOCIACIÓN CIVIL CASCOS AZULES DE ARGENTINA</h3>
+          <p>Personería Jurídica A-5.577/2025 · Registro Nacional RNA-AVMP</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="photo-placeholder">
+          <span class="photo-icon">👤</span>
+          <small>FOTO SOCIO</small>
+        </div>
+        <div class="card-info">
+          <h4 id="cardName">Carlos Ejemplo</h4>
+          <p class="card-num" id="cardNumber">AVMP-0001</p>
+          <div class="card-grid">
+            <div><span>Categoría:</span><b id="cardCategory">Asociado Activo</b></div>
+            <div><span>Misión / Contingente:</span><b id="cardMission">UNFICYP · FTA11</b></div>
+            <div><span>Despliegue / Período:</span><b id="cardPeriod">Chipre (1998)</b></div>
+            <div><span>Estado Cuota:</span><b id="cardFeeStatus" class="text-green">Al Día (Diciembre 2026)</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="card-footer">
+        <div class="qr-box">
+          <img id="qrImage" src="" alt="Código QR de verificación">
+        </div>
+        <div class="qr-desc">
+          <p><b>Verificación de Identidad</b></p>
+          <small>Escaneá para validar vigencia y personería jurídica institucional.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: ESTADO DE CUOTAS Y PAGOS -->
+  <section class="workspace">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">TESORERÍA INSTITUCIONAL</p>
+        <h2>Estado de Cuotas Sociales</h2>
+        <p class="muted">Registro unificado de aportes y cuotas mensuales.</p>
+      </div>
+      <span class="demo-pill" id="paymentSummaryPill">Al Día</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Período</th>
+            <th>Vencimiento</th>
+            <th>Monto</th>
+            <th>Estado</th>
+            <th>Comprobante</th>
+          </tr>
+        </thead>
+        <tbody id="feesTableBody">
+          <!-- Rellenado dinámico -->
+        </tbody>
+      </table>
+    </div>
+
+    <div class="payment-actions">
+      <h3>Informar / Registrar Pago de Cuota</h3>
+      <p>Podés abonar por Transferencia Bancaria / Mercado Pago a la cuenta oficial de la AVMP y subir el comprobante.</p>
+      <form id="payForm" class="pay-form">
+        <label>Período a abonar
+          <select id="payPeriod">
+            <option value="Diciembre 2026">Diciembre 2026 ($2.500)</option>
+            <option value="Enero 2027">Enero 2027 ($2.500)</option>
+          </select>
+        </label>
+        <label>Medio de Pago
+          <select id="payMethod">
+            <option value="Transferencia Bancaria CBU">Transferencia Bancaria CBU</option>
+            <option value="Mercado Pago / MP">Mercado Pago / MP</option>
+            <option value="Efectivo Tesorería">Efectivo Tesorería</option>
+          </select>
+        </label>
+        <label>Adjuntar Comprobante (opcional)
+          <input type="file" id="payFile" accept=".pdf,.jpg,.png,.jpeg">
+        </label>
+        <button type="submit" class="btn primary">Registrar Declaración de Pago</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: NOVEDADES Y BOLETÍN EXCLUSIVO -->
+  <section class="workspace">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">INFORMACIÓN OFICIAL</p>
+        <h2>Novedades y Comunicados Internos</h2>
+        <p class="muted">Convocatorias, reuniones de Comisión y beneficios para el asociado.</p>
+      </div>
+    </div>
+    <div class="news-list">
+      <article class="news-card">
+        <span class="news-date">01 DE DICIEMBRE, 2026</span>
+        <h3>Avances en la Gestión de la Sede Social Institucional</h3>
+        <p>Se presentaron las actuaciones administrativas correspondientes al expediente EX-2026-78272597-APN-DNV#MEC ante la Dirección Nacional de Vialidad para la cesión en comodato del predio destinado a nuestra futura sede nacional.</p>
+      </article>
+
+      <article class="news-card">
+        <span class="news-date">20 DE NOVIEMBRE, 2026</span>
+        <h3>Asamblea Anual de la Asociación Cascos Azules</h3>
+        <p>Se convoca a todos los asociados empadronados a la reunión informativa del último trimestre para revisar balances y el estado de la personería jurídica A-5.577/2025.</p>
+      </article>
+
+      <article class="news-card">
+        <span class="news-date">10 DE NOVIEMBRE, 2026</span>
+        <h3>Credenciales Digitales y Código QR Unificado</h3>
+        <p>Habilitación de la credencial oficial digital para la acreditación rápida en instituciones y convenios comunitarios.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  AVMP – Cascos Azules de Argentina · Área de Socios RNA-AVMP · Personería Jurídica A-5.577/2025
+</footer>
+
+<script src="socio.js"></script>
+</body>
+</html>

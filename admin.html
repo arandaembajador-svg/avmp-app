@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f50"><title>Panel presidencial | AVMP</title>
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="head"><a href="index.html" class="brand"><img src="assets/logo-avmp.webp" alt="Emblema AVMP"><span><b>AVMP</b><small>CASCOS AZULES DE ARGENTINA</small></span></a><span class="tag">PANEL PRESIDENCIAL · DEMOSTRACIÓN</span><a class="back" href="padron.html">Registro Nacional RNA-AVMP →</a></header>
+<main class="wrap">
+  <div class="intro"><p class="eyebrow">ÁREA DE GESTIÓN INSTITUCIONAL</p><h1>Panel presidencial</h1><p>Una vista de trabajo para organizar y revisar las solicitudes de afiliación de la Asociación.</p></div>
+  <div class="warning"><b>Prototipo de demostración.</b> Los nombres y registros que aparecen son ficticios. Esta versión funciona únicamente en este navegador y no tiene autenticación, servidor ni base de datos. No ingresar datos personales reales.</div>
+  <section class="stats" aria-label="Resumen de solicitudes">
+    <article><span>Total de solicitudes de ejemplo</span><strong id="totalCount">4</strong><small>Registros ficticios</small></article>
+    <article><span>Recibidas</span><strong id="receivedCount">1</strong><small>Esperan primera revisión</small></article>
+    <article><span>En verificación</span><strong id="reviewCount">1</strong><small>Antecedentes en revisión</small></article>
+    <article><span>Resueltas</span><strong id="resolvedCount">1</strong><small>Aprobadas o no aprobadas</small></article>
+  </section>
+  <section class="workspace">
+    <div class="section-head"><div><p class="eyebrow">GESTIÓN DE PERSONAS</p><h2>Solicitudes de afiliación</h2><p class="muted">Seleccioná una solicitud para consultar los datos de misión y registrar su estado de revisión.</p></div><span class="demo-pill">DATOS FICTICIOS</span></div>
+    <div class="toolbar"><label class="search">Buscar<input id="searchInput" type="search" placeholder="Nombre, misión o lugar…"></label><label class="filter">Filtrar por estado<select id="statusFilter"><option value="all">Todos los estados</option><option>Recibida</option><option>En verificación</option><option>Pendiente de información</option><option>Aprobada</option><option>No aprobada</option></select></label></div>
+    <div class="table-wrap"><table><thead><tr><th>Solicitante</th><th>Misión declarada</th><th>Fecha</th><th>Estado</th><th></th></tr></thead><tbody id="requestsBody"></tbody></table></div>
+    <p class="empty" id="emptyState" hidden>No hay solicitudes que coincidan con la búsqueda.</p>
+  </section>
+  <section class="panel"><div><p class="eyebrow">CRITERIO INSTITUCIONAL</p><h2>Verificación respetuosa</h2><p>Los datos de misión (nombre, número, lugar y año o período) orientan la consulta de antecedentes. Los documentos y fotografías son opcionales. La ausencia de archivos no impide revisar una solicitud. La aprobación corresponde a la autoridad competente, conforme al Estatuto.</p></div></section>
+  <section class="panel"><div><p class="eyebrow">PRÓXIMAS FUNCIONES</p><h2>Padrón, tesorería y credenciales</h2><p>Una vez conectado el sistema seguro, este panel podrá administrar altas aprobadas, cuotas, comprobantes, comunicaciones y credenciales digitales verificables.</p><a class="back" href="index.html">← Volver al sitio institucional</a></div></section>
+</main>
+<div class="modal-backdrop" id="detailBackdrop" hidden>
+ <section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+  <button class="close" id="closeDetail" aria-label="Cerrar">×</button>
+  <p class="eyebrow">DETALLE DE SOLICITUD · EJEMPLO FICTICIO</p><h2 id="detailTitle">Solicitud</h2><div id="detailContent"></div>
+  <label class="decision-label" for="statusChange">Actualizar estado de demostración</label>
+  <select id="statusChange"><option>Recibida</option><option>En verificación</option><option>Pendiente de información</option><option>Aprobada</option><option>No aprobada</option></select>
+  <label class="decision-label" for="internalNote">Nota interna (solo demostración)</label><textarea id="internalNote" rows="3" placeholder="Ej.: consultar antecedentes con autorización del solicitante…"></textarea>
+  <div class="modal-actions"><button class="btn secondary" id="cancelDetail">Cancelar</button><button class="btn primary" id="saveDecision">Guardar cambio de ejemplo</button></div>
+  <p class="fineprint">Los cambios solo se guardan localmente en este navegador y afectan únicamente estos registros ficticios.</p>
+ </section>
+</div>
+<footer>AVMP – Cascos Azules de Argentina · La Paz, único estado para convivir</footer>
+<script src="admin.js"></script>
+</body></html>
